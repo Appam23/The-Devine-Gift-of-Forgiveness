@@ -20,6 +20,15 @@ body {
   background: var(--paper);
 }
 
+.index-page {
+  background-color: #edf0df;
+  background-image: linear-gradient(rgb(255 255 255 / 58%), rgb(255 255 255 / 58%)), url("whiteLily.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-attachment: fixed;
+}
+
 .notes-page {
   background-color: #edf0df;
   background-image: linear-gradient(rgb(255 255 255 / 58%), rgb(255 255 255 / 58%)), url("Daffodils.png");
