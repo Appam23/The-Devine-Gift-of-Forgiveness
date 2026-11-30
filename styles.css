@@ -441,7 +441,19 @@ body {
   .site-header { background-position: center, right center; }
   .index-page,
   .notes-page,
-  .references-page { background-position: left center; }
+  .references-page {
+    background-position: left center;
+    background-size: cover;
+  }
+  .index-page {
+    background-image: linear-gradient(rgb(255 255 255 / 82%), rgb(255 255 255 / 82%)), url("whiteLily.png?v=20261130-2");
+  }
+  .notes-page {
+    background-image: linear-gradient(rgb(255 255 255 / 82%), rgb(255 255 255 / 82%)), url("Daffodils.png");
+  }
+  .references-page {
+    background-image: linear-gradient(rgb(255 255 255 / 82%), rgb(255 255 255 / 82%)), url("Lilies.png");
+  }
   .hero-header {
     width: calc(100% - 40px);
     grid-template-columns: 1fr;
