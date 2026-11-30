@@ -314,6 +314,7 @@ body {
 }
 
 @media (max-width: 560px) {
+  .site-header { background-position: center, right center; }
   .hero-header {
     width: calc(100% - 40px);
     grid-template-columns: 1fr;
