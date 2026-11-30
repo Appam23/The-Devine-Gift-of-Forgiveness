@@ -315,14 +315,16 @@ body {
 
 .site-footer {
   display: flex;
-  width: min(100% - 48px, 960px);
-  justify-content: space-between;
-  gap: 16px;
-  margin: 0 auto;
-  padding: 20px 0 28px;
+  width: 100%;
+  align-items: center;
+  flex-direction: column;
+  gap: 4px;
+  padding: 24px 20px;
   border-top: 1px solid #deddd3;
+  background: #f5f2eb;
   color: var(--reference-ink);
   font: 12px/1.5 Arial, sans-serif;
+  text-align: center;
 }
 
 .site-footer p { margin: 0; }
@@ -345,5 +347,4 @@ body {
   .notes-grid { grid-template-columns: 1fr; }
   .reading-entry { padding: 17px 0; }
   .journal { width: calc(100% - 40px); padding: 38px 0 48px; }
-  .site-footer { width: calc(100% - 40px); flex-direction: column; }
 }
