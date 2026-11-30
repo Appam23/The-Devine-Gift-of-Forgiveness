@@ -22,10 +22,10 @@ body {
 
 .index-page {
   background-color: #edf0df;
-  background-image: linear-gradient(rgb(255 255 255 / 58%), rgb(255 255 255 / 58%)), url("whiteLily.png");
+  background-image: linear-gradient(rgb(255 255 255 / 58%), rgb(255 255 255 / 58%)), url("whiteLily.png?v=20261130");
   background-position: center;
   background-repeat: no-repeat;
-  background-size: contain;
+  background-size: 100% auto;
   background-attachment: fixed;
 }
 
