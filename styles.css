@@ -446,13 +446,13 @@ body {
     background-size: cover;
   }
   .index-page {
-    background-image: linear-gradient(rgb(255 255 255 / 82%), rgb(255 255 255 / 82%)), url("whiteLily.png?v=20261130-2");
+    background-image: linear-gradient(rgb(255 255 255 / 55%), rgb(255 255 255 / 55%)), url("whiteLily.png?v=20261130-2");
   }
   .notes-page {
-    background-image: linear-gradient(rgb(255 255 255 / 82%), rgb(255 255 255 / 82%)), url("Daffodils.png");
+    background-image: linear-gradient(rgb(255 255 255 / 55%), rgb(255 255 255 / 55%)), url("Daffodils.png");
   }
   .references-page {
-    background-image: linear-gradient(rgb(255 255 255 / 82%), rgb(255 255 255 / 82%)), url("Lilies.png");
+    background-image: linear-gradient(rgb(255 255 255 / 55%), rgb(255 255 255 / 55%)), url("Lilies.png");
   }
   .hero-header {
     width: calc(100% - 40px);
