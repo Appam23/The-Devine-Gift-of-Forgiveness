@@ -449,9 +449,16 @@ body {
     background-image: linear-gradient(rgb(255 255 255 / 55%), rgb(255 255 255 / 55%)), url("whiteLily.png?v=20261130-2");
   }
   .notes-page {
-    background-image: linear-gradient(rgb(255 255 255 / 30%), rgb(255 255 255 / 30%)), url("White-Lily.png");
-    background-position: center top;
-    background-size: cover;
+    isolation: isolate;
+    background-image: none;
+  }
+  .notes-page::before {
+    position: fixed;
+    z-index: -1;
+    inset: 0;
+    background: linear-gradient(rgb(255 255 255 / 30%), rgb(255 255 255 / 30%)), url("White-Lily.png") center top / cover no-repeat;
+    content: "";
+    pointer-events: none;
   }
   .references-page {
     background-image: linear-gradient(rgb(255 255 255 / 55%), rgb(255 255 255 / 55%)), url("Lilies.png");
