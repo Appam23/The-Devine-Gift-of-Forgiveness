@@ -449,7 +449,9 @@ body {
     background-image: linear-gradient(rgb(255 255 255 / 55%), rgb(255 255 255 / 55%)), url("whiteLily.png?v=20261130-2");
   }
   .notes-page {
-    background-image: linear-gradient(rgb(255 255 255 / 55%), rgb(255 255 255 / 55%)), url("Daffodils.png");
+    background-image: linear-gradient(rgb(255 255 255 / 30%), rgb(255 255 255 / 30%)), url("White-Lily.png");
+    background-position: center top;
+    background-size: cover;
   }
   .references-page {
     background-image: linear-gradient(rgb(255 255 255 / 55%), rgb(255 255 255 / 55%)), url("Lilies.png");
