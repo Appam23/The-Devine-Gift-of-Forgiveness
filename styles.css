@@ -337,6 +337,12 @@ body {
   font: italic 18px/1.5 Georgia, 'Times New Roman', serif;
 }
 
+.references-page .reading-entry time,
+.references-page .reading-entry ul,
+.references-page .entry-theme {
+  color: #1f2937;
+}
+
 /* Personal journal and chapter notes */
 .journal {
   width: min(100% - 48px, 960px);
@@ -461,7 +467,16 @@ body {
     pointer-events: none;
   }
   .references-page {
-    background-image: linear-gradient(rgb(255 255 255 / 55%), rgb(255 255 255 / 55%)), url("Lilies.png");
+    isolation: isolate;
+    background-image: none;
+  }
+  .references-page::before {
+    position: fixed;
+    z-index: -1;
+    inset: 0;
+    background: linear-gradient(rgb(255 255 255 / 30%), rgb(255 255 255 / 30%)), url("Pink-Stargazer-Lily.png") center top / cover no-repeat;
+    content: "";
+    pointer-events: none;
   }
   .hero-header {
     width: calc(100% - 40px);
